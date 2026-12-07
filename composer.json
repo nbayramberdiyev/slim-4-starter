@@ -21,7 +21,7 @@
         "ext-json": "*",
         "php-di/php-di": "^7.1",
         "slim/psr7": "^1.8",
-        "slim/slim": "^4.15",
+        "slim/slim": "^4.16",
         "slim/twig-view": "^3.4",
         "symfony/translation": "^7.2",
         "symfony/twig-bridge": "^7.3",
